@@ -1,0 +1,4 @@
+{
+  "features": "default,serde",
+  "run": true
+}
